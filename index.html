@@ -1,24 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Maps Clone</title>
-        <script src="https://api.mapbox.com/mapbox-gl-js/v2.1.1/mapbox-gl.js"></script>
-        <link
-            href="https://api.mapbox.com/mapbox-gl-js/v2.1.1/mapbox-gl.css"
-            rel="stylesheet"
-        />
-        <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.js"></script>
-        <link
-            rel="stylesheet"
-            href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.css"
-            type="text/css"
-        />
-    </head>
-    <body style="margin: 0;">
-        <div id="map" style="width: 100vw; height: 100vh"></div>
-        <script src="script.js"></script>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maps Clone — Interactive Navigation &amp; Turn-by-Turn Directions</title>
+    <meta
+      name="description"
+      content="Interactive browser-based mapping and turn-by-turn route navigation application powered by Mapbox GL JS and the Mapbox Directions API."
+    />
+    <meta name="author" content="V Yeshwanth Krishna" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://maps.yeshwanth.net/" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://maps.yeshwanth.net/" />
+    <meta
+      property="og:title"
+      content="Maps Clone — Interactive Navigation &amp; Turn-by-Turn Directions"
+    />
+    <meta
+      property="og:description"
+      content="Interactive browser-based mapping and turn-by-turn route navigation powered by Mapbox GL JS."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Maps Clone — Interactive Navigation &amp; Turn-by-Turn Directions"
+    />
+    <meta
+      name="twitter:description"
+      content="Interactive browser-based mapping and turn-by-turn route navigation powered by Mapbox GL JS."
+    />
+
+    <!-- Icon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗺️</text></svg>"
+    />
+
+    <!-- Mapbox GL JS & Directions Plugin -->
+    <script src="https://api.mapbox.com/mapbox-gl-js/v2.1.1/mapbox-gl.js"></script>
+    <link
+      href="https://api.mapbox.com/mapbox-gl-js/v2.1.1/mapbox-gl.css"
+      rel="stylesheet"
+    />
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.css"
+      type="text/css"
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Maps Clone",
+        "url": "https://maps.yeshwanth.net/",
+        "description": "Interactive web mapping and turn-by-turn navigation application built with Mapbox GL JS.",
+        "applicationCategory": "NavigationApplication",
+        "operatingSystem": "Any",
+        "author": {
+          "@type": "Person",
+          "name": "V Yeshwanth Krishna",
+          "url": "https://yeshwanth.net/"
+        }
+      }
+    </script>
+  </head>
+  <body style="margin: 0;">
+    <div id="map" style="width: 100vw; height: 100vh"></div>
+    <script src="script.js"></script>
+  </body>
 </html>
