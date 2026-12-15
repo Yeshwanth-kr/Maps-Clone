@@ -29,8 +29,8 @@ jobs:
             for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
               JSON.parse(m[1]);
             }
-            JSON.parse(fs.readFileSync("site.webmanifest", "utf8"));
-            const ard = JSON.parse(fs.readFileSync(".well-known/ard.json", "utf8"));
+            JSON.parse(fs.readFileSync("site.webmanifest", "utf8").replace(/^\uFEFF/, ""));
+            const ard = JSON.parse(fs.readFileSync(".well-known/ard.json", "utf8").replace(/^\uFEFF/, ""));
             if (!Array.isArray(ard.entries) || ard.entries.length === 0) {
               throw new Error("Invalid ARD entries");
             }
