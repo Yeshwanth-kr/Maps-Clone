@@ -1,35 +1,44 @@
 mapboxgl.accessToken =
-    "pk.eyJ1IjoiamFpbmFheXVzaCIsImEiOiJja296Y2ZzbXYwNTR3MnBtd3V3N2lrcjRzIn0.OfUTxBaMCO3Ug0dF_Zvcjg";
-var map = new mapboxgl.Map({
+  "pk.eyJ1IjoiamFpbmFheXVzaCIsImEiOiJja296Y2ZzbXYwNTR3MnBtd3V3N2lrcjRzIn0.OfUTxBaMCO3Ug0dF_Zvcjg";
+
+const DEFAULT_CENTER = [-2.24, 53.48];
+let mapInstance = null;
+
+function setupMap(center) {
+  if (mapInstance) {
+    mapInstance.flyTo({ center, zoom: 15 });
+    return;
+  }
+
+  mapInstance = new mapboxgl.Map({
     container: "map",
     style: "mapbox://styles/mapbox/streets-v11",
-});
-navigator.geolocation.getCurrentPosition(successLocation, errorLocation, {
-    enableHighAccuracy: true,
-});
+    center,
+    zoom: 15,
+  });
+
+  const nav = new mapboxgl.NavigationControl();
+  mapInstance.addControl(nav, "top-right");
+
+  const directions = new MapboxDirections({
+    accessToken: mapboxgl.accessToken,
+  });
+  mapInstance.addControl(directions, "top-left");
+}
 
 function successLocation(position) {
-    setupMap([position.coords.longitude, position.coords.latitude]);
+  setupMap([position.coords.longitude, position.coords.latitude]);
 }
 
 function errorLocation() {
-    setupMap([-2.24, 53.48]);
+  setupMap(DEFAULT_CENTER);
 }
 
-function setupMap(center) {
-    const map = new mapboxgl.Map({
-        container: "map",
-        style: "mapbox://styles/mapbox/streets-v11",
-        center: center,
-        zoom: 15,
-    });
-
-    const nav = new mapboxgl.NavigationControl();
-    map.addControl(nav);
-
-    var directions = new MapboxDirections({
-        accessToken: mapboxgl.accessToken,
-    });
-
-    map.addControl(directions, "top-left");
+if ("geolocation" in navigator) {
+  navigator.geolocation.getCurrentPosition(successLocation, errorLocation, {
+    enableHighAccuracy: true,
+    timeout: 8000,
+  });
+} else {
+  errorLocation();
 }

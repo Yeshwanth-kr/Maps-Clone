@@ -1,0 +1,16 @@
+﻿# Maps Clone
+
+> Interactive browser-based mapping and turn-by-turn route navigation application powered by Mapbox GL JS and the Mapbox Directions API, built by V Yeshwanth Krishna.
+
+## Resources
+
+- [Maps Clone Web App](https://maps.yeshwanth.net/): Live interactive map with geolocation centering, zoom/compass navigation controls, and turn-by-turn directions.
+- [Source Code Repository](https://github.com/Yeshwanth-kr/Maps-Clone): Public HTML5, JavaScript, and Mapbox GL JS source code.
+- [Author Portfolio](https://yeshwanth.net/): Full-stack engineering portfolio and browser utilities by V Yeshwanth Krishna.
+- [Sitemap](https://maps.yeshwanth.net/sitemap.xml): XML sitemap for search and agent discovery.
+
+## Key Features
+
+- **Geolocation Centering:** Automatically centers on the user's current coordinates with high accuracy, falling back smoothly when location permission is declined.
+- **Turn-by-Turn Directions:** Integrated Mapbox Directions plugin supporting driving, walking, and cycling route planning.
+- **Zero-Build Static Delivery:** Pure HTML5 and vanilla JavaScript served directly via CDN and hardened Nginx containers.

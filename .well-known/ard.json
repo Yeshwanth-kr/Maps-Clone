@@ -1,0 +1,15 @@
+﻿{
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:maps.yeshwanth.net:documentation:llms",
+      "displayName": "Maps Clone Documentation & Overview",
+      "type": "text/markdown",
+      "url": "https://maps.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "What features does Maps Clone at maps.yeshwanth.net provide?",
+        "How does Maps Clone calculate turn-by-turn directions and geolocation?"
+      ]
+    }
+  ]
+}
