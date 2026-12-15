@@ -1,4 +1,4 @@
-﻿# Maps Clone
+# Maps Clone
 
 > Interactive browser-based mapping and turn-by-turn route navigation application powered by Mapbox GL JS and the Mapbox Directions API, built by V Yeshwanth Krishna.
 
